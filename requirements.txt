@@ -1,0 +1,6 @@
+selenium
+pytest
+pytest-html
+requests
+jsonschema
+python-dotenv

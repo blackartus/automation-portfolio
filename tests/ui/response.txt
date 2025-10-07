@@ -1,0 +1,9 @@
+============================= test session starts =============================
+collecting ... collected 3 items
+
+tests/ui/test_login.py::test_01_login_success
+tests/ui/test_login.py::test_02_negative
+tests/ui/test_login.py::test_03_false_positive
+
+============================= 3 passed in 21.57s ==============================
+PASSED                     [ 33%]PASSED                          [ 66%]PASSED                    [100%]
